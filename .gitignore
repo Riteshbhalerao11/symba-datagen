@@ -1,0 +1,5 @@
+# Generated data
+output/
+
+# Per-job CMake build dirs and compiled binaries
+build-*/
